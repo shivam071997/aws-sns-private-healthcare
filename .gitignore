@@ -1,0 +1,17 @@
+# AWS credentials and secrets
+.aws/
+.env
+*.pem
+*.key
+*.csv
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# OS files
+.DS_Store
+Thumbs.db
