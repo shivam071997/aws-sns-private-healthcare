@@ -119,3 +119,16 @@ The project successfully demonstrated private publishing of an SNS message from 
 AWS resources were deleted after testing to avoid unnecessary AWS usage.
 
 The EC2 key pair used for testing is intentionally excluded from this repository.
+
+## Key Learning Outcomes
+
+This project demonstrates:
+
+- AWS VPC networking
+- Interface VPC Endpoints
+- AWS PrivateLink
+- Amazon SNS
+- IAM roles
+- AWS CloudFormation
+- Private DNS
+- Secure AWS CLI usage
